@@ -1,4 +1,4 @@
-### Hi 👋
+### Hi 👋 !
 ![kAly GitHub stats](https://github-readme-stats.vercel.app/api?username=kaly-59&show=reviews&show_icons=true&icon_color=AB9265&theme=onedark)
 
 <!--
