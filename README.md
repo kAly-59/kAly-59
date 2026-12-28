@@ -1,7 +1,5 @@
 # Hi, I'm kAly 👋
 
-I build open-source game mods focused on quality-of-life improvements and simple installation.
-
 ## Featured projects
 
 | Project | Description | Download |
