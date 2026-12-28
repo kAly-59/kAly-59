@@ -7,7 +7,7 @@ I build open-source game mods focused on quality-of-life improvements and simple
 | Project | Description | Download |
 | :--- | :--- | :---: |
 | [**Auto Jacket Restore (AJR)**](https://github.com/kAly-59/auto-jacket-restore) | Automatically restores your jacket after removing body armor in GTA VI. | [Latest release](https://github.com/kAly-59/auto-jacket-restore/releases/latest) |
-| [**Armor Over Jacket (JOA)**](https://github.com/kAly-59/armor-over-jacket) | Keeps your jacket visible alongside body armor in GTA VI. | [Latest release](https://github.com/kAly-59/jacket-over-armor/releases/latest) |
+| [**Armor Over Jacket (AOJ)**](https://github.com/kAly-59/armor-over-jacket) | Keeps your jacket visible alongside body armor in GTA VI. | [Latest release](https://github.com/kAly-59/jacket-over-armor/releases/latest) |
 
 ## GitHub stats
 
