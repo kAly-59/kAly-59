@@ -9,7 +9,8 @@ I build open-source game mods focused on quality-of-life improvements and simple
 | [**Auto Jacket Restore (AJR)**](https://github.com/kAly-59/auto-jacket-restore) | Automatically restores your jacket after removing body armor in GTA VI. | [Latest release](https://github.com/kAly-59/auto-jacket-restore/releases/latest) |
 | [**Jacket Over Armor (JOA)**](https://github.com/kAly-59/jacket-over-armor) | Keeps your jacket visible alongside body armor in GTA VI. | [Latest release](https://github.com/kAly-59/jacket-over-armor/releases/latest) |
 
-Both mods support Jason and Lucia, use a single DLL and are available under the MIT license.
+Works for both Jason and Lucia, and when you are together. 
+Use a single DLL
 
 > [!IMPORTANT]
 > AJR and JOA are incompatible. Choose one or the other.
