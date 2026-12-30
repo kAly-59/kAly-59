@@ -12,5 +12,3 @@
 [![GitHub followers](https://img.shields.io/github/followers/kAly-59?style=flat-square&label=Followers)](https://github.com/kAly-59?tab=followers)
 [![AJR stars](https://img.shields.io/github/stars/kAly-59/auto-jacket-restore?style=flat-square&label=AJR%20stars)](https://github.com/kAly-59/auto-jacket-restore/stargazers)
 [![JOA stars](https://img.shields.io/github/stars/kAly-59/jacket-over-armor?style=flat-square&label=JOA%20stars)](https://github.com/kAly-59/jacket-over-armor/stargazers)
-
-[View my contributions and repositories](https://github.com/kAly-59?tab=overview)
